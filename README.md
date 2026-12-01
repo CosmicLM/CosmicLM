@@ -76,7 +76,7 @@ To ensure I am building deep intuition and muscle memory while using AI tools, I
 
 | **Project** | **Description** |
 | :--- | :--- |
-| **Anecho** | <img src="assets/Anecho.jpeg" alt="Anecho Preview" width="220" /> | *[View Code](https://github.com/CosmicLM/anecho)* <br> An error mitigation engine library for quantum computers. |
+| **Anecho** | <img src="Anecho.jpeg" alt="Anecho Preview" width="150" /> | *[View Code](https://github.com/CosmicLM/anecho)* <br> An error mitigation engine library for quantum computers. |
 | **Quantum Circuits** | *[View Code](https://github.com/CosmicLM/quantum-projects)* <br> Python implementations verifying quantum algorithms. |
 | **PyTo-Do** | *[View Code](https://github.com/CosmicLM/PyTo-Do)* <br> A task manager built in Python, with a GUI and a CLI. |
 | **GEDStats** | *[View Code](https://github.com/CosmicLM/GEDStats)* <br> Family history statistics analyzer (Rust). |
