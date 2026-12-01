@@ -74,13 +74,11 @@ To ensure I am building deep intuition and muscle memory while using AI tools, I
 
 ### Featured Projects
 
-| **Project** | **Description** |
-| :--- | :--- |
-| **Anecho** | <img src="Anecho.jpeg" alt="Anecho Preview" width="150" /> | *[View Code](https://github.com/CosmicLM/anecho)* <br> An error mitigation engine library for quantum computers. |
-| **Quantum Circuits** | *[View Code](https://github.com/CosmicLM/quantum-projects)* <br> Python implementations verifying quantum algorithms. |
-| **PyTo-Do** | *[View Code](https://github.com/CosmicLM/PyTo-Do)* <br> A task manager built in Python, with a GUI and a CLI. |
-| **GEDStats** | *[View Code](https://github.com/CosmicLM/GEDStats)* <br> Family history statistics analyzer (Rust). |
-
+| *Project* | *Description* |
+| ----- | ----- |
+| *Anecho* | <a href="https://github.com/CosmicLM/anecho"><img src="Anecho.jpeg" alt="Anecho Preview" width="200" /></a><br>[View Code](https://github.com/CosmicLM/anecho) An error mitigation engine library for quantum computers. |
+| *IQC 2026 Phase Transition* | <a href="https://github.com/CosmicLM/iqc-2026-paper-phase-transition"><img src="IQC.jpg" alt="IQC 2026 Phase Transition Preview" width="200" /></a><br>[View Code](https://github.com/CosmicLM/iqc-2026-paper-phase-transition) Classical and QAOA Ising-model simulation analyzing when Utah industries transition from paper to digital. |
+| *Quantum Circuits* | [View Code](https://github.com/CosmicLM/quantum-projects) Python implementations verifying quantum algorithms. |
 
 
 <br>
